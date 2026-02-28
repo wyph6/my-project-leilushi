@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>山海奇谭：秘境牌局</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top-banner">
+      <h1>山海奇谭：秘境牌局</h1>
+      <p>单机冒险式集换卡牌体验 · 国风演绎</p>
+    </header>
+
+    <main class="layout">
+      <aside class="panel adventure-panel">
+        <h2>冒险地图</h2>
+        <p class="hint">每局随机生成 8 位守关者，终点为古神残影。</p>
+        <div id="nodes" class="nodes"></div>
+        <button id="nextNodeBtn" class="btn">前往下一关</button>
+      </aside>
+
+      <section class="panel battle-panel">
+        <div class="status-row">
+          <div class="status-card character-card" id="playerStatus"></div>
+          <div class="status-card character-card" id="enemyStatus"></div>
+        </div>
+
+        <div class="arena-texture" id="arenaTexture"></div>
+        <div class="board" id="boardLog"></div>
+
+        <div class="action-row">
+          <button id="endTurnBtn" class="btn">结束回合</button>
+          <button id="restartBtn" class="btn secondary">重新冒险</button>
+        </div>
+
+        <h3>你的手牌</h3>
+        <div id="hand" class="hand"></div>
+      </section>
+
+      <aside class="panel deck-panel">
+        <h2>卡组与门派</h2>
+        <p class="hint">“墨、金、木、水、火”五系流派，随局构筑连携。</p>
+        <ul id="deckList" class="deck-list"></ul>
+      </aside>
+    </main>
+
+    <template id="cardTemplate">
+      <button class="card">
+        <img class="art" alt="卡牌贴图" />
+        <span class="name"></span>
+        <span class="cost"></span>
+        <span class="text"></span>
+      </button>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
